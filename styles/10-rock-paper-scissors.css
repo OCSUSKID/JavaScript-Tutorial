@@ -1,0 +1,49 @@
+body {
+  background-color: rgb(25, 25, 25);
+  color: white;
+  font-family: Arial;
+}
+
+.title {
+  font-size: 1.9rem;
+  font-weight: 700;
+}
+
+.button-container {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  margin-bottom: 50px;
+}
+
+.move-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  border-radius: 10px;
+  background-color: transparent;
+  border: 3px solid white;
+  border-radius: 50%;
+}
+
+.move-icon {
+  height: 3.15rem;
+}
+
+.result {
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+
+.score {
+  margin-top: 60px;
+}
+
+.reset-score-button {
+  padding: 8px 15px;
+  background-color: white;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+}

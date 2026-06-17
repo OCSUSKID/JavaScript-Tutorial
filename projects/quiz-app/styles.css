@@ -1,0 +1,7 @@
+*{box-sizing:border-box;font-family:Segoe UI, Roboto, Arial, sans-serif}
+body{background:#f5f7fb;color:#111;margin:0;padding:2rem}
+.container{max-width:640px;margin:0 auto;background:#fff;padding:2rem;border-radius:8px;box-shadow:0 6px 18px rgba(20,20,40,0.08)}
+button{padding:.6rem 1rem;border:0;border-radius:6px;background:#2563eb;color:#fff;cursor:pointer}
+button.hide{display:none}
+#question-container{margin:1rem 0}
+#result{margin-top:1rem;font-weight:600}
